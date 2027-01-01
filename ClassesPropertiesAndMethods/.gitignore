@@ -1,0 +1,58 @@
+# Visual Studio
+.vs/
+.vscode/
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.VisualState.xml
+
+# ReSharper
+.resharper
+.resharper.user
+*.resharper.user
+_ReSharper*/
+*.DotSettings.user
+
+# User-specific
+*.suo
+*.user
+*.userosscache
+*.sln.VC.db
+*.VC.db
+
+# Local history for Visual Studio
+.localhistory/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment files
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+packages/
+.nuget/
+
+# Node (if using)
+node_modules/
+npm-debug.log
